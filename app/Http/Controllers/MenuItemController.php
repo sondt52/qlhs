@@ -23,6 +23,9 @@ class MenuItemController extends Controller
         $filters = $request->only(['q', 'category_id', 'is_available']);
         $menuItems = $this->service->paginate(15, $filters);
         $categories = Category::query()->where('is_active', true)->orderBy('name')->get(['id','name']);
+        $userName = "soncan";
+        $class = "10";
+        $removeClass = "10ab";
         return view('menu_items.index', compact('menuItems', 'categories', 'filters'));
     }
 
