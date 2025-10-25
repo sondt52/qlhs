@@ -27,6 +27,7 @@ class MenuItemController extends Controller
         $class = "10";
         $removeClass = "10ab";
         $name = "soncan23";
+        sdsdsd;
         return view('menu_items.index', compact('menuItems', 'categories', 'filters'));
     }
 
